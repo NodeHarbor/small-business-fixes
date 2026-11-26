@@ -12,13 +12,23 @@ A skill is a short set of instructions Claude loads when the task comes up. You 
 | [vendor-invoice-inbox](skills/vendor-invoice-inbox) | One mailbox for vendor invoices, saved to SharePoint |
 | [first-draft-reply](skills/first-draft-reply) | A first draft of a customer email from your rough notes |
 
+For `first-draft-reply` there is nothing to set up: paste your notes and say "draft the email".
+
 ## What these do and don't do
 
 They guide you and write things for you. They do not log in to your phone system, Microsoft 365 or accounting software, and they never send anything on your behalf. You make the changes; a person approves anything that reaches a customer.
 
 ## Install
 
-**Claude apps (claude.ai, desktop):** download this repository as a ZIP, then zip one skill folder on its own (for example `missed-call-text-back`, with `SKILL.md` inside it) and upload it under Settings → Capabilities → Skills. Skills need to be enabled on your plan.
+**Claude apps (claude.ai, desktop):**
+
+1. In Settings → Capabilities, turn on *Code execution and file creation*.
+2. Download this repository (green Code button → Download ZIP) and unzip it.
+3. Open the `skills` folder and compress one skill folder into its own ZIP, for example `missed-call-text-back`. On a Mac, right-click → Compress. On Windows, right-click → Send to → Compressed folder. The folder itself must be inside the ZIP, with `SKILL.md` in it.
+4. In Claude, open Customize → Skills, choose the + button, then upload that ZIP.
+5. Switch the skill on. Repeat for each skill you want.
+
+On Team and Enterprise plans an owner has to allow skills for the organization first.
 
 **Claude Code, as a plugin (easiest):** this repository is also a plugin marketplace. In Claude Code, run:
 
@@ -37,6 +47,7 @@ That one-step form needs Claude Code 2.1.275 or later. On older versions, add th
 
 ```bash
 git clone https://github.com/NodeHarbor/small-business-fixes.git
+mkdir -p ~/.claude/skills
 cp -r small-business-fixes/skills/* ~/.claude/skills/
 ```
 
