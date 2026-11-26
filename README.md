@@ -20,7 +20,20 @@ They guide you and write things for you. They do not log in to your phone system
 
 **Claude apps (claude.ai, desktop):** download this repository as a ZIP, then zip one skill folder on its own (for example `missed-call-text-back`, with `SKILL.md` inside it) and upload it under Settings → Capabilities → Skills. Skills need to be enabled on your plan.
 
-**Claude Code:** copy the skill folders into `~/.claude/skills/`:
+**Claude Code, as a plugin (easiest):** this repository is also a plugin marketplace. In Claude Code, run:
+
+```
+/plugin install small-business-fixes --marketplace NodeHarbor/small-business-fixes
+```
+
+That one-step form needs Claude Code 2.1.275 or later. On older versions, add the marketplace first and then install:
+
+```
+/plugin marketplace add NodeHarbor/small-business-fixes
+/plugin install small-business-fixes@nodeharbor
+```
+
+**Claude Code, by hand:** copy the skill folders into `~/.claude/skills/`:
 
 ```bash
 git clone https://github.com/NodeHarbor/small-business-fixes.git

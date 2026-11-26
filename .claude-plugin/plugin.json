@@ -1,0 +1,13 @@
+{
+  "name": "small-business-fixes",
+  "description": "Five fixes a small business can set up in a week: missed-call text back, quote follow-ups, overdue invoice reminders, one inbox for vendor invoices, and first drafts of customer emails.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Node Harbor",
+    "url": "https://nodeharbor.io"
+  },
+  "homepage": "https://nodeharbor.io/guide",
+  "repository": "https://github.com/NodeHarbor/small-business-fixes",
+  "license": "MIT",
+  "keywords": ["small-business", "microsoft-365", "power-automate", "invoices", "quotes", "customer-email"]
+}

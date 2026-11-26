@@ -1,0 +1,25 @@
+{
+  "name": "nodeharbor",
+  "owner": {
+    "name": "Node Harbor",
+    "url": "https://nodeharbor.io"
+  },
+  "metadata": {
+    "description": "Skills from Node Harbor for small businesses."
+  },
+  "plugins": [
+    {
+      "name": "small-business-fixes",
+      "source": "./",
+      "description": "Five fixes a small business can set up in a week: missed-call text back, quote follow-ups, overdue invoice reminders, one inbox for vendor invoices, and first drafts of customer emails.",
+      "author": {
+        "name": "Node Harbor",
+        "url": "https://nodeharbor.io"
+      },
+      "homepage": "https://nodeharbor.io/guide",
+      "repository": "https://github.com/NodeHarbor/small-business-fixes",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
